@@ -1,0 +1,6 @@
+===== SYSTEM HEALTH REPORT =====
+CPU Usage: 100%
+Memory Usage: 11.0218%
+Disk Usage: 1%
+Internet: Connected
+Status: System is Healthy
